@@ -1,6 +1,6 @@
-# OpenVibe Hello World Python Backend
+# Snake V2 Python Backend
 
-A simple Flask-based backend API for the OpenVibe Hello World application.
+A simple Flask-based backend API for the Snake V2 application.
 
 ## API Endpoints
 
